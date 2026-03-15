@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Weather Tracker</title>
+    <!-- Use system fonts for a clean look -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🌤️ Async Weather Tracker</h1>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <div class="top-row">
+                <!-- Search Section -->
+                <div class="card left-col">
+                    <div class="section-title">Search City</div>
+                    <form id="weather-form">
+                        <input type="text" id="city-input" placeholder="Delhi, London" autocomplete="off" required>
+                        <button type="submit" id="search-btn">Search</button>
+                    </form>
+                    
+                    <div class="section-title history-title">Search History</div>
+                    <div id="history-container">
+                        <!-- History chips will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Weather Details Section -->
+                <div class="card right-col">
+                    <div class="section-title">Weather Info</div>
+                    <div id="weather-info-content">
+                        <!-- Content populated dynamically -->
+                    </div>
+                </div>
+            </div>
+
+
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
